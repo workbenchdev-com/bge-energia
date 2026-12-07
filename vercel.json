@@ -4,9 +4,9 @@
   "redirects": [
     { "source": "/sobre-nos", "destination": "/sobre", "permanent": true },
     { "source": "/projetos", "destination": "/cases", "permanent": true },
-    { "source": "/projetos/:slug*", "destination": "/cases", "permanent": true },
+    { "source": "/projetos/:slug+", "destination": "/cases", "permanent": true },
     { "source": "/clientes", "destination": "/#clientes", "permanent": true },
-    { "source": "/servicos/:slug*", "destination": "/servicos", "permanent": true }
+    { "source": "/servicos/:slug+", "destination": "/servicos", "permanent": true }
   ],
   "headers": [
     {
