@@ -21,7 +21,7 @@ Já aplicadas: logo oficial (`img/marca/`, versão colorida gerada a partir da b
 Fotos de obras em `img/cases/` (campo `"foto"` no `cases.json`) e nos serviços comercial, rural, usinas e O&M.
 
 Ainda com ilustração no lugar de foto:
-- cases Fazenda Solar Arapongas e B&B Hamburgueria
+- case B&B Hamburgueria
 - serviço de eletropostos (`_src/pages/servicos.html`)
 - fotos dos sócios/equipe (`_src/pages/sobre.html`)
 
