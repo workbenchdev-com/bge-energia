@@ -1,0 +1,48 @@
+<!--meta
+{
+  "title": "Cases e projetos de energia solar | BGE Energia — Maringá e região",
+  "description": "Projetos de energia solar entregues pela BGE: residências, comércios, indústrias, propriedades rurais e usinas de solo em Maringá, Paranavaí, Arapongas, Tibagi e região.",
+  "path": "/cases",
+  "wa_msg": "Olá! Vi os cases no site da BGE e quero um projeto parecido."
+}
+-->
+<section class="pg-topo">
+  <div class="wrap">
+    <nav class="migalha" aria-label="Você está em"><a href="/">Início</a> / <span>Cases</span></nav>
+    <h1>Projetos que já estão gerando economia</h1>
+    <p>Residências, comércios, indústrias, propriedades rurais e usinas de solo. Filtre por tipo de projeto ou cidade.</p>
+  </div>
+</section>
+
+<section class="secao secao-cases">
+  <div class="wrap">
+    {{cases_filtros}}
+    {{cases_grid}}
+    <p class="cases-vazio" data-vazio hidden>Nenhum projeto com esse filtro ainda. <a href="#" data-wa-link>Que tal ser o primeiro?</a></p>
+  </div>
+</section>
+
+<section class="secao secao-clara">
+  <div class="wrap">
+    <div class="titulo-secao">
+      <p class="sobretitulo">Vídeos</p>
+      <h2>Veja de perto</h2>
+    </div>
+    <div class="videos">
+      <figure>{{> yt-expoinga}}<figcaption>BGE na Expoingá 2025</figcaption></figure>
+      <figure>{{> yt-sicoob}}<figcaption>Usina Sicoob Unicoob</figcaption></figure>
+      <figure>{{> yt-bk}}<figcaption>Burger King</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="cta-final">
+  <div class="wrap cta-in">
+    <h2>O próximo case pode ser o seu.</h2>
+    <p>Mande sua conta de luz e receba uma estimativa de um engenheiro da BGE.</p>
+    <div class="hero-acoes">
+      <a class="btn btn-wa btn-g" href="#" data-wa-link data-track="whatsapp_cta_final">{{> icon-wa}} Pedir orçamento</a>
+      <a class="btn btn-claro btn-g" href="/#simulador">Simular economia</a>
+    </div>
+  </div>
+</section>

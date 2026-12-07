@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bge.eng.br/sitemap.xml

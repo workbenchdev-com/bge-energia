@@ -1,0 +1,42 @@
+{
+  "_leia": "Cada cidade gera uma página /energia-solar-<slug> para SEO local. Endereço e telefone das unidades fora de Maringá: CONFIRMAR com o cliente (deixe vazio para não exibir).",
+  "cidades": [
+    {
+      "slug": "maringa",
+      "nome": "Maringá",
+      "sede": true,
+      "endereco": "Av. Dr. Alexandre Rasgulaeff, 5525 – Jardim Real, Maringá/PR, 87083-000",
+      "lat": -23.4205, "lng": -51.9331,
+      "regiao": "Maringá, Sarandi, Paiçandu, Marialva, Mandaguaçu e toda a região metropolitana",
+      "intro": "A sede da BGE fica em Maringá, no Jardim Real. Daqui saem as equipes de engenharia e instalação que atendem residências, comércios, indústrias e propriedades rurais da região metropolitana.",
+      "vizinhas": ["Sarandi", "Paiçandu", "Marialva", "Mandaguaçu", "Iguaraçu", "Mandaguari"]
+    },
+    {
+      "slug": "paranavai",
+      "nome": "Paranavaí",
+      "endereco": "",
+      "lat": -23.0732, "lng": -52.4651,
+      "regiao": "Paranavaí, Nova Esperança, Alto Paraná, Tamboara e o noroeste do estado",
+      "intro": "Paranavaí é um dos pontos de atendimento da BGE no noroeste do Paraná. Já entregamos na cidade projetos residenciais, comerciais e rurais — como a usina da Construtora Arrimo e sistemas em propriedades rurais.",
+      "vizinhas": ["Nova Esperança", "Alto Paraná", "Tamboara", "Graciosa", "Amaporã", "Guairaçá"]
+    },
+    {
+      "slug": "loanda",
+      "nome": "Loanda",
+      "endereco": "",
+      "lat": -22.9231, "lng": -53.1372,
+      "regiao": "Loanda, Santa Isabel do Ivaí, Planaltina do Paraná, Nova Londrina e região",
+      "intro": "Em Loanda a BGE atende produtores rurais, comércios e residências com projetos de energia solar e instalações elétricas, com equipe técnica que conhece a realidade da região.",
+      "vizinhas": ["Santa Isabel do Ivaí", "Planaltina do Paraná", "Nova Londrina", "Querência do Norte", "Porto Rico"]
+    },
+    {
+      "slug": "santa-cruz-de-monte-castelo",
+      "nome": "Santa Cruz de Monte Castelo",
+      "endereco": "",
+      "lat": -22.9586, "lng": -53.2967,
+      "regiao": "Santa Cruz de Monte Castelo, Querência do Norte, Santa Mônica e região",
+      "intro": "Santa Cruz de Monte Castelo abriga um dos cases mais completos da BGE: a usina de solo da Sicoob Unicoob, que compensa a energia de 8 unidades consumidoras e recebe manutenção preventiva da nossa equipe.",
+      "vizinhas": ["Querência do Norte", "Santa Mônica", "Loanda", "Santa Isabel do Ivaí", "Porto Rico"]
+    }
+  ]
+}

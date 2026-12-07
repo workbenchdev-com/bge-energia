@@ -1,0 +1,37 @@
+<section class="pg-topo">
+  <div class="wrap">
+    <nav class="migalha" aria-label="Você está em"><a href="/">Início</a> / <a href="/cases">Cases</a> / <span>{{c_titulo}}</span></nav>
+    <span class="tag tag-{{c_tipo}}">{{c_tipo_nome}}</span>
+    <h1>{{c_titulo}}</h1>
+    <p>{{c_resumo}}</p>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="wrap case-det">
+    <div class="case-det-principal">
+      <div class="case-det-midia">{{c_midia}}</div>
+      <h2>O projeto</h2>
+      <p>{{c_texto}}</p>
+      {{c_depoimento}}
+      {{c_galeria}}
+    </div>
+    <aside class="case-ficha">
+      <h2 class="h3">Ficha técnica</h2>
+      <dl>{{c_ficha}}</dl>
+      <h3 class="h4">Serviços envolvidos</h3>
+      <ul class="lista-check">{{c_servicos}}</ul>
+      <a class="btn btn-wa btn-bloco" href="#" data-wa-link data-track="whatsapp_case">{{> icon-wa}} Quero um projeto assim</a>
+    </aside>
+  </div>
+</section>
+
+<section class="secao secao-clara">
+  <div class="wrap">
+    <div class="titulo-secao titulo-linha">
+      <h2>Outros projetos parecidos</h2>
+      <a class="btn btn-ghost" href="/cases">Ver todos os cases</a>
+    </div>
+    {{c_relacionados}}
+  </div>
+</section>

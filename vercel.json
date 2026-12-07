@@ -1,0 +1,17 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/sobre-nos", "destination": "/sobre", "permanent": true },
+    { "source": "/projetos", "destination": "/cases", "permanent": true },
+    { "source": "/projetos/:slug*", "destination": "/cases", "permanent": true },
+    { "source": "/clientes", "destination": "/#clientes", "permanent": true },
+    { "source": "/servicos/:slug*", "destination": "/servicos", "permanent": true }
+  ],
+  "headers": [
+    {
+      "source": "/(css|js|img)/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    }
+  ]
+}

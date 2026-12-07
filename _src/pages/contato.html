@@ -1,0 +1,63 @@
+<!--meta
+{
+  "title": "Contato | BGE Energia — Maringá/PR",
+  "description": "Fale com a BGE Energia: WhatsApp (44) 99836-9907, contato@bge.eng.br. Av. Dr. Alexandre Rasgulaeff, 5525 – Jardim Real, Maringá/PR. Seg. a sex., 8h às 18h.",
+  "path": "/contato",
+  "wa_msg": "Olá! Vim pela página de contato da BGE.",
+  "ld_negocio": true
+}
+-->
+<section class="pg-topo">
+  <div class="wrap">
+    <nav class="migalha" aria-label="Você está em"><a href="/">Início</a> / <span>Contato</span></nav>
+    <h1>Fale com a BGE</h1>
+    <p>O jeito mais rápido é o WhatsApp — mande uma foto da sua conta de luz e um engenheiro responde. Se preferir, preencha o formulário.</p>
+  </div>
+</section>
+
+<section class="secao">
+  <div class="wrap contato-grid">
+    <form class="form" id="form-orcamento" novalidate>
+      <h2>Pedir orçamento</h2>
+      <div class="form-linha">
+        <label>Nome<input name="nome" autocomplete="name" required></label>
+        <label>WhatsApp<input name="telefone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(44) 9 0000-0000" required></label>
+      </div>
+      <fieldset class="form-tipo">
+        <legend>Tipo de cliente</legend>
+        <label><input type="radio" name="tipo" value="Residencial" checked><span>Residencial</span></label>
+        <label><input type="radio" name="tipo" value="Empresa / indústria"><span>Empresa</span></label>
+        <label><input type="radio" name="tipo" value="Rural"><span>Rural</span></label>
+        <label><input type="radio" name="tipo" value="Eletroposto"><span>Eletroposto</span></label>
+        <label><input type="radio" name="tipo" value="Manutenção de usina"><span>O&amp;M</span></label>
+      </fieldset>
+      <div class="form-linha">
+        <label>Cidade<input name="cidade" autocomplete="address-level2" list="lista-cidades" required></label>
+        <label>Valor médio da conta (R$)<input name="conta" inputmode="numeric" placeholder="Ex.: 600"></label>
+      </div>
+      <datalist id="lista-cidades"><option value="Maringá"><option value="Paranavaí"><option value="Loanda"><option value="Santa Cruz de Monte Castelo"><option value="Sarandi"><option value="Paiçandu"><option value="Marialva"><option value="Arapongas"></datalist>
+      <label>Mensagem (opcional)<textarea name="mensagem" rows="3"></textarea></label>
+      <label class="form-lgpd"><input type="checkbox" name="lgpd" required> Concordo que a BGE use estes dados para responder ao meu pedido, conforme a <a href="/privacidade">política de privacidade</a>.</label>
+      <button class="btn btn-wa btn-g btn-bloco" type="submit">{{> icon-wa}} Enviar pelo WhatsApp</button>
+      <p class="form-erro" data-form-erro role="alert" hidden></p>
+      <p class="form-obs">Ao enviar, o WhatsApp abre com seu pedido já preenchido. Prefere e-mail? <a href="mailto:{{email}}">{{email}}</a></p>
+    </form>
+
+    <aside class="contato-info">
+      <ul class="contato-lista">
+        <li><span class="ci-ico">{{> icon-wa}}</span><div><strong>WhatsApp</strong><a href="#" data-wa-link data-track="whatsapp_contato">{{whatsapp_exibir}}</a></div></li>
+        <li><span class="ci-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z M3 6l9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span><div><strong>E-mail</strong><a href="mailto:{{email}}">{{email}}</a></div></li>
+        <li><span class="ci-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 00-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 00-7-7zm0 9.5A2.5 2.5 0 1112 6.5a2.5 2.5 0 010 5z" fill="currentColor"/></svg></span><div><strong>Sede</strong><span>{{endereco}}<br>{{cidade}}/{{uf}} · {{cep}}</span></div></li>
+        <li><span class="ci-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span><div><strong>Horário</strong><span>{{horario}}</span></div></li>
+      </ul>
+      <div class="mapa-embed" data-mapa>
+        <button type="button" class="mapa-carregar" data-mapa-btn>
+          <span>Ver a sede no Google Maps</span>
+          <small>Carrega o mapa do Google</small>
+        </button>
+      </div>
+      <h2 class="h3">Outras unidades</h2>
+      {{unidades_lista}}
+    </aside>
+  </div>
+</section>
